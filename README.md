@@ -1,4 +1,5 @@
 # chess64
+https://jaiguyisland.github.io/chess64/
 
 A free, chess.com-style chess site that runs **entirely in the browser**. There is no server, so it hosts for free on GitHub Pages and works offline once loaded.
 
