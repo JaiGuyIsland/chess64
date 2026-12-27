@@ -23,17 +23,6 @@ A free, chess.com-style chess site that runs **entirely in the browser**. There 
 - Right-click and drag on the board to **draw arrows**
 - Installable as an app (PWA) and fully playable offline
 
-## Deploy to GitHub Pages
-
-The built site is committed in `docs/`.
-
-1. Push this repo to GitHub.
-2. Repo **Settings → Pages → Build and deployment → Deploy from a branch**.
-3. Choose your branch and the **`/docs`** folder, then Save.
-4. Your site appears at `https://<you>.github.io/<repo>/`.
-
-If you change the source, run `pnpm build` and commit the updated `docs/` folder to redeploy.
-
 ## Develop
 
 Requires Node 22+ and pnpm.
